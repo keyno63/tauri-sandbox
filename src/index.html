@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tauri File Viewer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Tauri Sample</p>
+        <h1>このディレクトリのファイル一覧</h1>
+        <p class="hero-copy">
+          アプリ起動時のカレントディレクトリを Rust 側で読み取り、一覧表示します。
+        </p>
+        <button id="reload-button" type="button">再読み込み</button>
+      </header>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="label">Current Directory</p>
+            <p id="directory-path" class="directory-path">読み込み中...</p>
+          </div>
+          <p id="status-text" class="status-text">取得中</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>名前</th>
+                <th>種別</th>
+                <th>サイズ</th>
+              </tr>
+            </thead>
+            <tbody id="file-list"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <template id="empty-state-template">
+      <tr>
+        <td colspan="3" class="empty-state">表示できる項目がありません。</td>
+      </tr>
+    </template>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
