@@ -26,3 +26,8 @@ npm run tauri dev
 ```
 
 `/src-tauri/target/release/`に生成物がでます。
+
+## LICENSE
+
+Apache License 2.0  
+See [LICENSE](LICENSE)
